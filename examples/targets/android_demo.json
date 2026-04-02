@@ -1,0 +1,17 @@
+{
+  "app_id": "travel-mini-android",
+  "platform": "android",
+  "app_package": "com.example.travel",
+  "app_activity": ".MainActivity",
+  "device_name": "Android Emulator",
+  "os_version": "14",
+  "use_emulator": true,
+  "auth": {
+    "mode": "optional",
+    "credential_source": "env",
+    "credentials_ref": "YOUTUBE_ANDROID_ACCOUNT",
+    "prefer_guest_path": true
+  },
+  "max_actions": 20,
+  "max_depth": 5
+}

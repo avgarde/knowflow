@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtual environment in repo root
+bin/
+include/
+lib/
+pyvenv.cfg
+.venv/
+venv/
+
+# Runtime outputs
+artifacts/
+exports/
+runtime/
+flow.dot
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

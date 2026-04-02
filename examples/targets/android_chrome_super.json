@@ -1,0 +1,38 @@
+{
+  "app_id": "chrome-google-explore",
+  "platform": "android",
+  "app_package": "com.android.chrome",
+  "app_activity": "com.google.android.apps.chrome.Main",
+  "device_name": "emulator-5554",
+  "os_version": "17",
+  "use_emulator": true,
+  "input_mode": "auto",
+  "exploration_inputs": {
+    "url": "https://www.google.com",
+    "search": "best coffee shops in singapore"
+  },
+  "auth": {
+    "mode": "avoid",
+    "prefer_guest_path": true,
+    "guest_keywords": [
+      "skip",
+      "not now",
+      "continue without",
+      "no thanks",
+      "use without an account"
+    ],
+    "login_keywords": [
+      "sign in",
+      "log in",
+      "continue with google",
+      "sync"
+    ],
+    "create_account_keywords": [
+      "create account",
+      "sign up"
+    ]
+  },
+  "max_actions": 40,
+  "max_depth": 8
+}
+

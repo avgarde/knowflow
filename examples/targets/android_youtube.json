@@ -1,0 +1,11 @@
+{
+  "app_id": "YouTube",
+  "platform": "android",
+  "app_package": "com.google.android.youtube",
+  "app_activity": ".app.honeycomb.Shell$HomeActivity",
+  "device_name": "Android Emulator",
+  "os_version": "17",
+  "use_emulator": true,
+  "max_actions": 20,
+  "max_depth": 5
+}

@@ -1,0 +1,10 @@
+{
+  "app_id": "travel-mini-web",
+  "platform": "web",
+  "start_url": "https://example.test",
+  "allowed_domains": [
+    "example.test"
+  ],
+  "max_actions": 20,
+  "max_depth": 5
+}
